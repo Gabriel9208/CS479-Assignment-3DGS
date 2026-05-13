@@ -1,0 +1,5 @@
+scene: chair, lpips: 0.0272, psnr: 27.6552
+scene: lego, lpips: 0.0348, psnr: 26.7409
+scene: materials, lpips: 0.0302, psnr: 25.6301
+scene: drums, lpips: 0.0657, psnr: 21.6588
+scene: average, lpips: 0.0395, psnr: 25.4213
